@@ -12,4 +12,6 @@ int main (){
     }else{
         printf("%d is Zero", n);
     }
+
+    return 0;
 }
